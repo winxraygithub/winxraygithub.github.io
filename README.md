@@ -1,4 +1,4 @@
-# 11月19日 | Winxray Github每天更新21.9M/S免费节点订阅地址分享  更新时间 2026-11-19 09:12:55
+# 11月28日 | Winxray Github每天更新20.6M/S免费节点订阅地址分享  更新时间 2026-11-28 10:01:32
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://winxraygithub.github.io" target="_blank">点击跳转</a>
 
 ## clash使用教程：
@@ -9,23 +9,23 @@
 
 ### 免费Clash节点订阅链接
 
-- https://winxraygithub.github.io/uploads/2026/11/0-20261119.yaml
-- https://winxraygithub.github.io/uploads/2026/11/1-20261119.yaml
-- https://winxraygithub.github.io/uploads/2026/11/2-20261119.yaml
-- https://winxraygithub.github.io/uploads/2026/11/3-20261119.yaml
-- https://winxraygithub.github.io/uploads/2026/11/4-20261119.yaml
+- https://winxraygithub.github.io/uploads/2026/11/0-20261128.yaml
+- https://winxraygithub.github.io/uploads/2026/11/1-20261128.yaml
+- https://winxraygithub.github.io/uploads/2026/11/2-20261128.yaml
+- https://winxraygithub.github.io/uploads/2026/11/3-20261128.yaml
+- https://winxraygithub.github.io/uploads/2026/11/4-20261128.yaml
 
 ### 免费V2ray节点订阅链接
 
-- https://winxraygithub.github.io/uploads/2026/11/0-20261119.txt
-- https://winxraygithub.github.io/uploads/2026/11/1-20261119.txt
-- https://winxraygithub.github.io/uploads/2026/11/2-20261119.txt
-- https://winxraygithub.github.io/uploads/2026/11/3-20261119.txt
-- https://winxraygithub.github.io/uploads/2026/11/4-20261119.txt
+- https://winxraygithub.github.io/uploads/2026/11/0-20261128.txt
+- https://winxraygithub.github.io/uploads/2026/11/1-20261128.txt
+- https://winxraygithub.github.io/uploads/2026/11/2-20261128.txt
+- https://winxraygithub.github.io/uploads/2026/11/3-20261128.txt
+- https://winxraygithub.github.io/uploads/2026/11/4-20261128.txt
 
 ### 免费Sing-box节点订阅链接
 
-- https://winxraygithub.github.io/uploads/2026/11/20261119.json
+- https://winxraygithub.github.io/uploads/2026/11/20261128.json
 
 ## 更多Clash节点订阅 ：
 
